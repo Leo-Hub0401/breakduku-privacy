@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="摸了个鱼（BreakDoku）隐私权政策 / Privacy Policy">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>隐私权政策 | 摸了个鱼 BreakDoku</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fc;
+      --surface: #ffffff;
+      --text: #202536;
+      --muted: #687086;
+      --line: #e7e9f0;
+      --accent: #5367d9;
+      --accent-soft: #eef0ff;
+      --warning-bg: #fff8e8;
+      --warning-line: #f1d99b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 44px 0 56px; }
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #f0f2ff 100%);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 34px 32px;
+      box-shadow: 0 12px 34px rgba(35, 45, 90, .06);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo {
+      width: 52px; height: 52px; display: grid; place-items: center;
+      border-radius: 16px; background: var(--accent); color: white;
+      font-size: 25px; font-weight: 800; letter-spacing: -1px;
+    }
+    h1 { margin: 0; font-size: clamp(25px, 4vw, 34px); line-height: 1.25; }
+    .subtitle { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+    .intro { margin: 24px 0 0; color: #4b5368; }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0; }
+    .lang-switch { display: inline-flex; gap: 4px; padding: 4px; background: #e9ebf4; border-radius: 12px; }
+    .lang-switch button {
+      border: 0; border-radius: 9px; padding: 9px 16px; cursor: pointer;
+      background: transparent; color: #555d72; font-size: 14px; font-weight: 650;
+    }
+    .lang-switch button.active { background: white; color: var(--accent); box-shadow: 0 2px 8px rgba(20,30,60,.08); }
+    .updated { color: var(--muted); font-size: 13px; }
+    main {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 20px; padding: 34px 38px;
+    }
+    section + section { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 12px; font-size: 20px; line-height: 1.4; }
+    h3 { margin: 18px 0 8px; font-size: 16px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .notice {
+      margin: 22px 0 0; padding: 14px 16px; border-radius: 12px;
+      background: var(--warning-bg); border: 1px solid var(--warning-line);
+      color: #71551b; font-size: 13px;
+    }
+    .contact {
+      background: #f7f8fc; border: 1px solid var(--line);
+      border-radius: 14px; padding: 16px 18px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 22px 8px 0; }
+    [hidden] { display: none !important; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 20px, 900px); padding: 20px 0 32px; }
+      .hero { padding: 24px 20px; border-radius: 17px; }
+      main { padding: 24px 20px; border-radius: 17px; }
+      .toolbar { align-items: flex-start; flex-direction: column; }
+      .updated { align-self: flex-end; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">B</div>
+        <div>
+          <h1>摸了个鱼</h1>
+          <p class="subtitle">BreakDoku · Privacy Policy</p>
+        </div>
+      </div>
+      <p class="intro" id="hero-zh">欢迎游玩《摸了个鱼》（BreakDoku）。我们重视你的隐私。本政策说明本应用可能如何处理与应用使用有关的信息，以及你可以如何管理自己的隐私。</p>
+      <p class="intro" id="hero-en" hidden>Thank you for playing BreakDoku. We respect your privacy. This policy explains how information related to your use of the app may be processed and how you can manage your privacy.</p>
+    </header>
+
+    <div class="toolbar">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" id="btn-zh" aria-pressed="true">简体中文</button>
+        <button type="button" id="btn-en" aria-pressed="false">English</button>
+      </div>
+      <div class="updated" id="updated-zh">生效日期：[填写日期]</div>
+      <div class="updated" id="updated-en" hidden>Effective date: [Insert date]</div>
+    </div>
+
+    <main>
+      <article id="content-zh" lang="zh-CN">
+        <section>
+          <h2>1. 简介</h2>
+          <p>《摸了个鱼》（BreakDoku，以下简称“本应用”）是一款休闲逻辑解谜游戏。本应用面向 13 岁及以上的青少年和成年人，并非专门为 13 岁以下儿童设计。</p>
+          <p>本政策适用于本应用及其相关服务。使用本应用即表示你已阅读本政策。若你不同意本政策，请停止使用本应用。</p>
+        </section>
+
+        <section>
+          <h2>2. 我们收集和处理的信息</h2>
+          <p>本应用不要求用户创建账户或登录，也不提供由开发者运营的在线排行榜。目前本应用未集成独立的第三方统计分析 SDK。为提供广告服务，应用可能使用 Google AdMob。根据设备、系统、地区、广告设置及 SDK 版本，Google AdMob 及其合作伙伴可能自动收集或处理以下类别的信息：</p>
+          <ul>
+            <li><strong>设备标识符：</strong>例如广告 ID、App Set ID 或其他用于广告投放、频次控制、归因、防欺诈及相关服务的标识符。</li>
+            <li><strong>大致位置信息：</strong>可能根据 IP 地址推断的大致位置；本应用不会为广告目的主动请求设备的精确 GPS 位置，除非未来另有明确说明并取得适当权限。</li>
+            <li><strong>应用活动信息：</strong>例如应用启动、广告展示、广告点击、视频广告观看及与广告互动有关的信息。</li>
+            <li><strong>诊断和性能信息：</strong>例如崩溃日志、错误报告、性能数据、启动时间及其他用于保障广告服务稳定性的信息。</li>
+            <li><strong>网络及技术信息：</strong>例如 IP 地址、设备和操作系统信息、语言设置、网络状态，以及提供和保护服务所需的技术数据。</li>
+          </ul>
+          <p>具体处理的数据类型可能因 Google 服务配置、设备设置、用户所在地区及适用法律而有所不同。我们不会仅凭本政策声称每一类信息在所有设备或所有地区都会被收集。</p>
+        </section>
+
+        <section>
+          <h2>3. 第三方广告服务</h2>
+          <p>本应用可能通过 Google AdMob 展示广告。Google 及其广告合作伙伴可能使用相关信息提供、个性化（如适用）或限制广告、衡量广告效果、检测无效流量及防止欺诈。</p>
+          <p>Google 对相关信息的处理受其自身隐私政策及服务条款约束。你可以通过 Google 的广告设置管理广告个性化选项；具体选项可能因账户、设备及所在地区而异。</p>
+          <p>Google 隐私政策：<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+          <p>Google 广告设置：<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://adssettings.google.com/</a></p>
+        </section>
+
+        <section>
+          <h2>4. 信息的使用目的</h2>
+          <p>相关信息可能用于以下目的：</p>
+          <ul>
+            <li>在应用中展示广告，并在适用情况下管理广告个性化；</li>
+            <li>限制广告展示频次及衡量广告展示、点击和效果；</li>
+            <li>检测、预防无效流量、欺诈、滥用及安全风险；</li>
+            <li>诊断崩溃、排查错误并改善应用及广告服务的稳定性；</li>
+            <li>遵守适用法律法规及监管要求。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. 信息共享</h2>
+          <p>为实现上述广告和技术功能，相关信息可能由 Google AdMob、Google 及其广告合作伙伴按照各自的隐私政策和适用法律进行处理或共享。</p>
+          <p>除上述服务提供所必需的情形外，我们不会出售用户的个人信息。若法律法规要求，或为保护用户、开发者及公众的合法权益所必需，相关信息也可能依法披露。</p>
+        </section>
+
+        <section>
+          <h2>6. 未成年人隐私</h2>
+          <p>本应用并非专门为 13 岁以下儿童设计，也不以 13 岁以下儿童为目标受众。我们不会故意要求 13 岁以下儿童向我们提交个人信息。</p>
+          <p>不同国家或地区对儿童及未成年人的定义可能不同。广告展示、数据处理及同意机制将根据用户所在地区、适用法律以及 Google Play 和 AdMob 的相关政策进行配置。若适用法律要求取得父母或监护人同意，我们将按照适用要求处理。</p>
+          <p>如果你认为儿童在未经适当同意的情况下向我们提供了个人信息，请通过本政策末尾的联系方式与我们联系。</p>
+        </section>
+
+        <section>
+          <h2>7. 数据安全</h2>
+          <p>我们会采取与应用规模和业务性质相适应的合理措施，保护我们所控制的信息，避免未经授权的访问、使用或披露。第三方服务的数据传输和安全措施由相应服务提供商负责，并受其政策约束。</p>
+          <p>互联网传输和电子存储方式均无法保证绝对安全，因此我们不能承诺信息在任何情况下都绝对安全。</p>
+        </section>
+
+        <section>
+          <h2>8. 数据存储、保留与删除</h2>
+          <p>本应用不要求用户注册账户。游戏进度及设置可能保存在你的设备本地；如果应用版本或设备平台提供云备份、系统备份或其他同步功能，相关数据也可能由相应平台按照其规则保存。卸载应用、清除应用数据或更换设备可能导致本地游戏进度丢失。</p>
+          <p>由 Google AdMob 或其合作伙伴处理的信息，其保存期限、删除机制及用户管理方式由 Google 或相关服务提供商依其政策和适用法律决定。</p>
+          <p>如你希望咨询我们可能持有的信息，请使用下方联系方式与我们联系。由于本应用没有用户账户系统，我们可能无法将第三方广告服务处理的数据与某一具体用户直接关联，也无法代替第三方执行其系统中的数据删除操作。</p>
+        </section>
+
+        <section>
+          <h2>9. 你的隐私权利与选择</h2>
+          <p>根据你所在地区的适用法律，你可能有权请求访问、更正、删除或限制处理某些个人信息，或反对某些处理活动。你也可以通过设备系统设置重置或限制广告标识符，并通过 Google 提供的工具管理广告个性化设置。</p>
+          <p>如需向我们提出隐私相关请求，请通过本政策末尾的邮箱联系。对于由 Google 或其他第三方独立处理的数据，你可能需要直接向相应服务提供商提出请求。</p>
+        </section>
+
+        <section>
+          <h2>10. 第三方服务及外部链接</h2>
+          <p>本应用可能包含由第三方提供的广告或链接。第三方网站和服务不受本政策控制。我们建议你在使用相关服务前阅读其隐私政策。</p>
+        </section>
+
+        <section>
+          <h2>11. 本政策的更新</h2>
+          <p>我们可能根据应用功能、服务提供商、法律法规或业务实践的变化更新本政策。更新后的版本将在本页面发布，并更新生效日期。建议你定期查看本页面，以了解最新的隐私保护安排。</p>
+        </section>
+
+        <section>
+          <h2>12. 联系我们</h2>
+          <div class="contact">
+            <p><strong>应用名称：</strong>摸了个鱼（BreakDoku）</p>
+            <p><strong>开发者：</strong>[填写开发者或工作室名称]</p>
+            <p><strong>联系邮箱：</strong><a href="mailto:[填写联系邮箱]">[填写联系邮箱]</a></p>
+            <p><strong>生效日期：</strong>[填写日期]</p>
+          </div>
+        </section>
+      </article>
+
+      <article id="content-en" lang="en" hidden>
+        <section>
+          <h2>1. Introduction</h2>
+          <p>BreakDoku (the “App”) is a casual logic puzzle game. The App is intended for teenagers aged 13 and older and adults. It is not specifically designed for children under the age of 13.</p>
+          <p>This Privacy Policy applies to the App and its related services. By using the App, you acknowledge that you have read this Policy. If you do not agree with this Policy, please stop using the App.</p>
+        </section>
+
+        <section>
+          <h2>2. Information We Collect and Process</h2>
+          <p>The App does not require users to create an account or sign in, and it does not provide a developer-operated online leaderboard. The App currently does not integrate a separate third-party analytics SDK. The App may use Google AdMob to serve advertisements. Depending on your device, operating system, location, advertising settings and SDK version, Google AdMob and its partners may automatically collect or process the following categories of information:</p>
+          <ul>
+            <li><strong>Device identifiers:</strong> Such as the Advertising ID, App Set ID or other identifiers used for advertising, frequency capping, attribution, fraud prevention and related services.</li>
+            <li><strong>Approximate location:</strong> Approximate location that may be inferred from an IP address. The App does not actively request precise GPS location for advertising purposes unless this is separately disclosed and appropriate permission is obtained in the future.</li>
+            <li><strong>App activity:</strong> Such as app launches, ad impressions, ad clicks, video ad views and interactions with advertisements.</li>
+            <li><strong>Diagnostics and performance data:</strong> Such as crash logs, error reports, performance data, app launch time and other information used to maintain the stability of advertising services.</li>
+            <li><strong>Network and technical information:</strong> Such as IP address, device and operating system information, language settings, network status and technical data needed to provide and protect the services.</li>
+          </ul>
+          <p>The exact information processed may vary depending on Google service configuration, device settings, your region and applicable law. This Policy does not mean that every category is collected on every device or in every region.</p>
+        </section>
+
+        <section>
+          <h2>3. Third-Party Advertising Services</h2>
+          <p>The App may display advertisements through Google AdMob. Google and its advertising partners may use relevant information to provide and, where applicable, personalize or limit advertisements, measure ad performance, detect invalid traffic and prevent fraud.</p>
+          <p>Google’s processing of information is governed by its own Privacy Policy and terms. You may manage advertising personalization through Google’s ad settings. Available options may vary depending on your account, device and region.</p>
+          <p>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
+          <p>Google Ads Settings: <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">https://adssettings.google.com/</a></p>
+        </section>
+
+        <section>
+          <h2>4. How Information Is Used</h2>
+          <p>Relevant information may be used for the following purposes:</p>
+          <ul>
+            <li>Displaying advertisements in the App and managing ad personalization where applicable;</li>
+            <li>Limiting ad frequency and measuring ad impressions, clicks and performance;</li>
+            <li>Detecting and preventing invalid traffic, fraud, abuse and security risks;</li>
+            <li>Diagnosing crashes, troubleshooting errors and improving the stability of the App and advertising services; and</li>
+            <li>Complying with applicable laws and regulatory requirements.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. Information Sharing</h2>
+          <p>To provide the advertising and technical functions described above, relevant information may be processed or shared by Google AdMob, Google and their advertising partners in accordance with their respective privacy policies and applicable laws.</p>
+          <p>We do not sell users’ personal information. Information may also be disclosed where required by law or where reasonably necessary to protect the rights and safety of users, the developer or the public.</p>
+        </section>
+
+        <section>
+          <h2>6. Children’s Privacy</h2>
+          <p>The App is not specifically designed for children under 13 and is not intended to target children under 13. We do not knowingly ask children under 13 to submit personal information to us.</p>
+          <p>The definition of a child or minor may vary by country or region. Advertising, data processing and consent mechanisms will be configured in accordance with the user’s region, applicable laws, and relevant Google Play and AdMob policies. Where parental or guardian consent is required by applicable law, we will follow the applicable requirements.</p>
+          <p>If you believe that a child has provided personal information to us without appropriate consent, please contact us using the details at the end of this Policy.</p>
+        </section>
+
+        <section>
+          <h2>7. Data Security</h2>
+          <p>We take reasonable measures appropriate to the scale and nature of the App to protect information under our control against unauthorized access, use or disclosure. Data transmission and security measures for third-party services are the responsibility of the relevant service providers and are governed by their policies.</p>
+          <p>No method of internet transmission or electronic storage is completely secure, and we cannot guarantee absolute security in all circumstances.</p>
+        </section>
+
+        <section>
+          <h2>8. Data Storage, Retention and Deletion</h2>
+          <p>The App does not require user accounts. Game progress and settings may be stored locally on your device. If a version of the App or your device platform provides cloud backup, system backup or other synchronization features, related data may also be stored by the relevant platform under its own rules. Uninstalling the App, clearing app data or changing devices may result in the loss of locally stored game progress.</p>
+          <p>Information processed by Google AdMob or its partners is retained, deleted and managed by Google or the relevant service provider in accordance with their policies and applicable laws.</p>
+          <p>If you would like to inquire about information that we may hold, please contact us using the details below. Because the App does not have a user account system, we may not be able to associate data processed by third-party advertising services with a specific user or perform deletion within a third party’s systems on that provider’s behalf.</p>
+        </section>
+
+        <section>
+          <h2>9. Your Privacy Rights and Choices</h2>
+          <p>Depending on the laws in your region, you may have the right to request access to, correction or deletion of certain personal information, to restrict certain processing, or to object to certain processing activities. You may also reset or limit advertising identifiers through your device settings and manage ad personalization through tools provided by Google.</p>
+          <p>To submit a privacy-related request to us, please contact us using the email address below. For data independently processed by Google or another third party, you may need to submit your request directly to that service provider.</p>
+        </section>
+
+        <section>
+          <h2>10. Third-Party Services and External Links</h2>
+          <p>The App may contain advertisements or links provided by third parties. Third-party websites and services are not controlled by this Policy. We encourage you to review their privacy policies before using those services.</p>
+        </section>
+
+        <section>
+          <h2>11. Changes to This Policy</h2>
+          <p>We may update this Policy to reflect changes to App features, service providers, laws or business practices. The updated version will be posted on this page with a revised effective date. We encourage you to review this page periodically.</p>
+        </section>
+
+        <section>
+          <h2>12. Contact Us</h2>
+          <div class="contact">
+            <p><strong>App:</strong> 摸了个鱼 (BreakDoku)</p>
+            <p><strong>Developer:</strong> [Insert developer or studio name]</p>
+            <p><strong>Email:</strong> <a href="mailto:[Insert contact email]">[Insert contact email]</a></p>
+            <p><strong>Effective date:</strong> [Insert date]</p>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <div class="notice" id="notice-zh">
+      <strong>发布前请完成：</strong>将开发者名称、联系邮箱和生效日期替换为真实信息；并确认第 8 节关于游戏进度存储的描述符合实际版本。请根据最终集成的 AdMob SDK 版本、广告配置及目标地区政策，核对 Google Play Console 的 Data safety 声明。
+    </div>
+    <div class="notice" id="notice-en" hidden>
+      <strong>Before publishing:</strong> Replace the developer name, contact email and effective date with your actual information. Confirm that Section 8 accurately describes how game progress is stored in the released version. Review your Google Play Console Data safety declarations against the actual AdMob SDK version, ad configuration and policies in your target regions.
+    </div>
+
+    <footer>© <span id="year"></span> BreakDoku. All rights reserved.</footer>
+  </div>
+
+  <script>
+    (function () {
+      const zhButton = document.getElementById('btn-zh');
+      const enButton = document.getElementById('btn-en');
+      const zhContent = document.getElementById('content-zh');
+      const enContent = document.getElementById('content-en');
+      const zhIds = ['hero-zh', 'updated-zh', 'notice-zh'];
+      const enIds = ['hero-en', 'updated-en', 'notice-en'];
+
+      function setLanguage(language) {
+        const isChinese = language === 'zh';
+        zhContent.hidden = !isChinese;
+        enContent.hidden = isChinese;
+        zhIds.forEach(id => document.getElementById(id).hidden = !isChinese);
+        enIds.forEach(id => document.getElementById(id).hidden = isChinese);
+        zhButton.classList.toggle('active', isChinese);
+        enButton.classList.toggle('active', !isChinese);
+        zhButton.setAttribute('aria-pressed', String(isChinese));
+        enButton.setAttribute('aria-pressed', String(!isChinese));
+        document.documentElement.lang = isChinese ? 'zh-CN' : 'en';
+        document.title = isChinese
+          ? '隐私权政策 | 摸了个鱼 BreakDoku'
+          : 'Privacy Policy | BreakDoku';
+      }
+
+      zhButton.addEventListener('click', () => setLanguage('zh'));
+      enButton.addEventListener('click', () => setLanguage('en'));
+      document.getElementById('year').textContent = new Date().getFullYear();
+      setLanguage('zh');
+    })();
+  </script>
+</body>
+</html>
